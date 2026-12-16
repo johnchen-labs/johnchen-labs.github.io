@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[90373,["/_next/static/chunks/e08ca4c072085ebd.js","/_next/static/chunks/0aa95a38e7d1ce70.js"],""]
+3:I[11282,["/_next/static/chunks/d5e289bff96cf0c1.js","/_next/static/chunks/0eed89cda4daeeed.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"RyX8TWZxwHefdbmPrylCo","rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","className":"wrap flex min-h-svh flex-col items-start justify-center gap-6","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"className":"text-[clamp(28px,4vw,44px)] font-bold leading-tight","children":"这一页已经不在了。"}],["$","$L2",null,{"href":"/","className":"btn btn-solid","children":"回到陈泽铭的主页"}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/0aa95a38e7d1ce70.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null

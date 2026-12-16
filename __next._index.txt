@@ -1,0 +1,10 @@
+1:"$Sreact.fragment"
+2:I[33499,["/_next/static/chunks/e08ca4c072085ebd.js"],"LanguageProvider"]
+3:I[89606,["/_next/static/chunks/e08ca4c072085ebd.js"],"StarSky"]
+4:I[99041,["/_next/static/chunks/d5e289bff96cf0c1.js","/_next/static/chunks/0eed89cda4daeeed.js"],"default"]
+5:I[59683,["/_next/static/chunks/d5e289bff96cf0c1.js","/_next/static/chunks/0eed89cda4daeeed.js"],"default"]
+6:I[90373,["/_next/static/chunks/e08ca4c072085ebd.js","/_next/static/chunks/0aa95a38e7d1ce70.js"],""]
+7:I[94312,["/_next/static/chunks/e08ca4c072085ebd.js"],"CometCursor"]
+8:I[86402,["/_next/static/chunks/e08ca4c072085ebd.js"],"Analytics"]
+:HL["/_next/static/chunks/4fda872a346925c6.css","style"]
+0:{"buildId":"RyX8TWZxwHefdbmPrylCo","rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/4fda872a346925c6.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/e08ca4c072085ebd.js","async":true}]],["$","html",null,{"lang":"en","data-type":"service","className":"source_serif_4_c3ad532d-module___aah3q__variable","children":["$","body",null,{"children":["$","$L2",null,{"children":[null,["$","$L3",null,{}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"id":"main","className":"wrap flex min-h-svh flex-col items-start justify-center gap-6","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"className":"text-[clamp(28px,4vw,44px)] font-bold leading-tight","children":"这一页已经不在了。"}],["$","$L6",null,{"href":"/","className":"btn btn-solid","children":"回到陈泽铭的主页"}]]}],[]]}],["$","$L7",null,{}],["$","$L8",null,{}]]}]}]}]]}],"loading":null,"isPartial":false}
