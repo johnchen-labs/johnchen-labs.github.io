@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[99041,["/_next/static/chunks/d5e289bff96cf0c1.js","/_next/static/chunks/0eed89cda4daeeed.js"],"default"]
+3:I[59683,["/_next/static/chunks/d5e289bff96cf0c1.js","/_next/static/chunks/0eed89cda4daeeed.js"],"default"]
+4:I[90373,["/_next/static/chunks/25b168942b1c6fa5.js","/_next/static/chunks/0aa95a38e7d1ce70.js"],""]
+5:I[86402,["/_next/static/chunks/25b168942b1c6fa5.js"],"Analytics"]
+:HL["/_next/static/chunks/fe98e194a65d706a.css","style"]
+0:{"buildId":"VRfFEIWn7CyhUs4dL3QDL","rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/fe98e194a65d706a.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/25b168942b1c6fa5.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[["$","main",null,{"className":"wrap","style":{"minHeight":"100svh","display":"grid","alignContent":"center","justifyItems":"start","gap":28},"children":[["$","h1",null,{"className":"big","style":{"fontSize":"clamp(30px,5vw,60px)"},"children":"这一页已经不在了"}],["$","$L4",null,{"href":"/","className":"btn o","children":"回到主页 Home"}]]}],[]]}],["$","$L5",null,{}]]}]}]]}],"loading":null,"isPartial":false}

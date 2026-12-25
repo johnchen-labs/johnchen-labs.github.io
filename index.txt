@@ -1,0 +1,272 @@
+1:"$Sreact.fragment"
+2:I[99041,["/_next/static/chunks/d5e289bff96cf0c1.js","/_next/static/chunks/0eed89cda4daeeed.js"],"default"]
+3:I[59683,["/_next/static/chunks/d5e289bff96cf0c1.js","/_next/static/chunks/0eed89cda4daeeed.js"],"default"]
+4:I[90373,["/_next/static/chunks/25b168942b1c6fa5.js","/_next/static/chunks/0aa95a38e7d1ce70.js"],""]
+5:I[86402,["/_next/static/chunks/25b168942b1c6fa5.js"],"Analytics"]
+b:I[21585,[],"default"]
+:HL["/_next/static/chunks/fe98e194a65d706a.css","style"]
+6:T730e,<nav class="nav" aria-label="Page navigation"><div class="wrap">
+  <a class="me" href="#top">Zeming Chen</a>
+  <a class="h" href="#work">Internships</a><a class="h" href="#lead">Projects I led</a><a class="h" href="#off">Outside work</a><a class="h" href="#study">Coursework</a>
+  <a class="lang" href="/zh/" hreflang="zh" aria-label="切换到中文">中文</a>
+  <a class="btn k" href="/resume-zeming-chen.pdf#page=2" target="resume" rel="noopener">Résumé</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <h1 class="name big" aria-label="Zeming Chen"><span aria-hidden="true">Zeming</span><span aria-hidden="true">Chen</span></h1>
+  <button class="pic" type="button" aria-label="Hear another line"><img data-i="talk" src="/site/img/talk.webp" width="600" height="800" decoding="async" fetchpriority="high" alt="Zeming Chen speaking into a microphone"><svg class="wv" viewBox="0 0 100 100" aria-hidden="true"><path d="M78 34a24 24 0 0 0 0 32"/><path d="M58 22a42 42 0 0 0 0 56"/><path d="M38 10a60 60 0 0 0 0 80"/></svg></button>
+  <div class="txt">
+    <p class="say big" aria-live="polite"></p>
+    <dl class="kv"><dt>Seeking</dt><dd>AI product internship</dd><dt>Where</dt><dd>Mainland China, Hong Kong, Singapore</dd><dt>From</dt><dd>February 2027</dd><dt>School</dt><dd>Tsinghua MIM 2028, Fudan bachelor’s</dd><dt>Interned at</dt><dd>Tencent Video, Shopee, BYD, VF</dd></dl>
+    <a class="btn o" href="/resume-zeming-chen.pdf#page=2" target="resume" rel="noopener">Résumé</a>
+  </div>
+</header>
+
+<main>
+<section class="strip" id="work" aria-roledescription="swipe sideways" aria-label="Internships">
+  <div class="wrap hd"><h2 class="big">Shipping in big companies</h2>
+    <div class="tabs" role="tablist"><i></i>
+    <button class="tab" type="button" role="tab"><b>Tencent Video</b><span>14 features in 2 weeks</span></button>
+    <button class="tab" type="button" role="tab"><b>Shopee</b><span>Ad creation +30%</span></button>
+    <button class="tab" type="button" role="tab"><b>Three companies</b><span>Chores, automated</span></button>
+  </div></div>
+  <div class="view"><div class="track" tabindex="0" role="group" aria-label="Internships, swipe sideways">
+
+    <article class="slide tx" aria-label="Tencent Video"><div class="card">
+      <div class="front">
+        <div class="txt" data-f>
+          <p class="co">Tencent Video<i>AI Product Intern, Apr – Aug 2026</i></p>
+          <p class="sub">Onsolo, an AI video creation platform</p>
+          <p class="l1 big">Free-form canvas in 2 weeks</p>
+          <p class="n14 big"><b aria-label="14">14</b><span>features</span></p>
+          <p class="l3">Not happy with the shot? Keep editing it</p>
+          <div class="foot"><div><b class="big">5 days<svg viewBox="0 0 74 40" aria-label="cut to"><path d="M5 20h60M48 5l17 15-17 15"/></svg>2</b><span>to sign off, with clickable prototypes</span></div><button class="more" type="button"><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>How I did it</button></div>
+        </div>
+        <div class="cv">
+          <div class="stg"><img class="im" data-i="s3" src="/site/img/s3.webp" width="900" height="1038" decoding="async" loading="lazy" alt="Sample picture: a valley in the Dolomites"><img class="im2" data-i="s3" src="/site/img/s3.webp" width="900" height="1038" decoding="async" loading="lazy" alt=""><div class="lit"></div><div class="rg"></div><div class="fr"></div><b class="fc big">85mm</b><div class="th"><img data-i="s1" src="/site/img/s1.webp" width="900" height="1038" decoding="async" loading="lazy" alt=""><img data-i="s2" src="/site/img/s2.webp" width="900" height="1038" decoding="async" loading="lazy" alt=""><img data-i="s3" src="/site/img/s3.webp" width="900" height="1038" decoding="async" loading="lazy" alt=""></div><div class="wv2"></div><div class="fls"></div></div>
+          <button class="tip" type="button"><svg viewBox="0 0 24 24"><path d="M5 2l14 11-6.4.9L9.6 20z"/></svg><span>Try 8 of them (demo)</span></button>
+          <p class="cap"></p>
+          <div class="dock"><div class="kn"><b></b></div><div class="tools"></div></div>
+        </div>
+      </div>
+      <div class="scrim"></div>
+      <div class="sheet" role="dialog" aria-label="Tencent Video, how I did it"><button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+        <h3 class="big">How I did it</h3>
+        <div class="cols">
+          <div><div class=v data-v=pick></div><h4>Choose what to build</h4><p>After studying rivals and asking users, we weighed three things: <b>is it useful, is it easy to pick up, what does it cost to add.</b></p></div>
+          <div><div class=v data-v=ok></div><h4>One real result first</h4><p>At launch, more features was not the point. <b>We wanted new users to finish one or two pieces they could really use.</b></p></div>
+          <div><div class=v data-v=sub></div><h4>Show it running</h4><p>For subtitles, I <b>ran a speech recognition model on my own machine and built a working prototype</b>, then pushed it to launch.</p></div>
+        </div></div>
+    </div></article>
+
+    <article class="slide sp" aria-label="Shopee"><div class="card">
+      <div class="front">
+        <p class="co" data-f>Shopee<i><span class="nb">Ads Product Intern,&nbsp;</span><span class="nb">Dec 2025 – Apr 2026</span></i></p>
+        <h3 class="big" data-f><span class="nb">Few small sellers</span> <span class="nb">ran storewide ads.</span><br><span class="nb">I designed a task</span> <span class="nb">to get them started</span></h3>
+        <div class="tk">
+          <p class="q">What sellers see (demo)</p><p class="w">Spend a set amount, get a reward</p><div class="bar"><i></i></div><button class="go" type="button">Claim task</button>
+          <div class="pop"><p>Almost there,<br>task not finished</p><button class="go" type="button">Keep going</button></div>
+          <div class="win"><b class="big">+22%</b><p>more tasks finished by the group<br>that saw this reminder (A/B test)</p><button class="again" type="button" aria-label="Play again"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 3v5h-5"/></svg></button></div>
+        </div>
+        <div class="path"><div class="br"><b>2 weeks</b></div><div class="ln"></div><div class="dn"></div></div>
+        <div class="nums" data-f><div class="a"><b class="big">+30%</b><span class="nb">3 weeks after launch,&nbsp;</span><span class="nb">small sellers creating storewide ads</span></div><div class="b1"><b class="big">+17%</b>ad spend</div><div class="b2"><b class="big" aria-label="down 10%"><i class="mn"></i>10%</b>ads switched off</div><button class="more" type="button"><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>How I did it</button></div>
+      </div>
+      <div class="scrim"></div>
+      <div class="sheet" role="dialog" aria-label="Shopee, how I did it"><button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+        <h3 class="big">How I did it</h3>
+        <div class="cols">
+          <div><div class=v data-v=shop></div><h4>Spotted in the data</h4><p>Ad data showed small sellers using storewide ads less than average. <b>Two weeks from strategy sync to tech review.</b></p></div>
+          <div><div class=v data-v=steps></div><h4>Three steps, three nudges</h4><p>Claim, complete, collect: each step got its own pop-up. <b>A/B tests told us which one worked.</b></p></div>
+          <div><div class=v data-v=phone></div><h4>Learning from rivals</h4><p>I studied TikTok Shop and Alimama and found <b>5 promising entry points</b>. In-app top-ups <b>+15%</b>, new top-up users <b>+13%</b>.</p></div>
+        </div></div>
+    </div></article>
+
+    <article class="slide tr3 dk" aria-label="Three companies"><div class="card">
+      <div class="front">
+        <h3 class="big" data-f><span class="nb">At three companies,</span><span class="nb">I automated a chore</span></h3>
+        <div class="clk"></div><div class="rows" data-f></div>
+        <button class="more" type="button" data-f><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>BYD and VF</button>
+      </div>
+      <div class="scrim"></div>
+      <div class="sheet" role="dialog" aria-label="BYD and VF"><button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+        <h3 class="big">BYD and VF</h3>
+        <div class="cols">
+          <div><div class=v data-v=arc></div><h4>BYD: lined up in a week</h4><p>Overseas marketing, Jun – Aug 2025. For a Chinese media trip to Brazil, I <b>lined up CCTV and car creators within a week</b> and supported them remotely.</p></div>
+          <div><div class=v data-v=guide></div><h4>BYD: tour guide</h4><p>I <b>guided overseas car creators through the BYD museum</b>, then joined their two-day test drive.</p></div>
+          <div><div class=v data-v=papers></div><h4>VF: 20+ weekly reports</h4><p>Data analysis, May – Nov 2024. I built dashboards for 6 brands and <b>sent global teams 20+ weekly China market reports</b>.</p></div>
+        </div></div>
+    </div></article>
+  </div><button class="ar prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><button class="ar next" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button></div>
+</section>
+
+<section class="strip" id="lead" style="--n:4" aria-roledescription="swipe sideways" aria-label="SenseTrip and events I ran">
+  <div class="wrap hd"><h2 class="big">Leading people into AI</h2>
+    <div class="tabs" role="tablist"><i></i>
+    <button class="tab" type="button" role="tab"><b>Trust AI?</b><span>Every miss, a rule</span></button>
+    <button class="tab" type="button" role="tab"><b>10 real trips</b><span>Team lead, 2nd place</span></button>
+    <button class="tab" type="button" role="tab"><b>AI camp</b><span>Organizer, 61 teams</span></button>
+    <button class="tab" type="button" role="tab"><b>Mira Care</b><span>Team lead, top 50</span></button>
+  </div></div>
+  <div class="view"><div class="track" tabindex="0" role="group" aria-label="SenseTrip and events I ran, swipe sideways">
+
+    <article class="slide q4 dk" aria-label="Would you trust the AI"><div class="card">
+      <div class="front">
+        <p class="co" data-f>SenseTrip<i>AI trip planner for groups</i></p>
+        <h3 class="big" data-f>Would you<br>trust the AI?</h3>
+        <div class="gs">
+          <div class="g fog"><img data-i="cloudsea" src="/site/img/cloudsea.webp" width="552" height="690" decoding="async" loading="lazy" alt="Zermatt, the Matterhorn after the clouds cleared"><img class="fogl" data-i="fog" src="/site/img/fog.webp" width="720" height="900" decoding="async" loading="lazy" alt="A mountain path in fog"><div class="bd"><p class="ask">Fog. It says it will lift</p><div class="yn"><button type="button" data-v="1">Wait</button><button type="button" data-v="0">Leave</button></div><p class="an big"></p></div></div>
+          <div class="g tkf"><div class="face fa"><span class="nm">Cable car</span><b class="pr big">30</b><span class="un">francs</span><svg class="cab" viewBox="0 0 320 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-10 164L74 74l34 34 62-84 74 92 22-22 70 70"/><path d="M-10 128L330 6"/><g class="car"><path d="M0 0v26"/><rect x="-27" y="26" width="54" height="40" rx="9"/><path d="M-27 47h54M0 26v21"/></g></svg></div><div class="face fb"><span class="nm">At the counter</span><b class="pr big">90</b><span class="un">francs</span></div><div class="bd"><p class="ask">It says 30 francs</p><div class="yn"><button type="button" data-v="0">Trust</button><button type="button" data-v="1">Doubt</button></div><p class="an big"></p></div></div>
+        </div>
+        <div class="rl" data-f><p class="pre">Both really happened</p><p class="rule">The rule since then:<b class="big">Can’t verify it?<br>Say “unknown”</b></p></div>
+        <button class="more" type="button" data-f><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>More from the road</button>
+      </div>
+      <div class="scrim"></div>
+      <div class="sheet" role="dialog" aria-label="More from the road"><button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+        <h3 class="big">More from the road</h3>
+        <div class="cols">
+          <div><div class=v data-v=cable></div><h4>Cable car closed, trip wasted</h4><p>We added a region-and-season knowledge base. <b>Mountain routes now check the cable car first.</b></p></div>
+          <div><div class=v data-v=chat></div><h4>Rain the next day</h4><p>The night before, it offered to <b>swap the two days</b>, Interlaken and Zermatt, by itself.</p></div>
+          <div><div class=v data-v=ok></div><h4>Who decides</h4><p>AI only drafts. <b>Nothing is final until a person confirms it.</b></p></div>
+        </div></div>
+    </div></article>
+
+    <article class="slide t10" aria-label="10 real trips"><div class="card">
+      <div class="front">
+        <div class="txt" data-f>
+          <p class="co">SenseTrip<em class="chip">Team lead</em><i>Team of 3</i></p>
+          <h3 class="big">10 real trips,<br>better each time</h3>
+          <p class="me2">After every trip I led a review and set what to fix next</p>
+          <div class="aw"><div><b class="big">2nd place</b>Future Traveler Challenge<br>100+ teams</div><div><b class="big">SDG award</b>Highest International<br>Potential, Tsinghua</div></div>
+        </div>
+        <div class="ph"><span class="no big" aria-hidden="true"></span><div class="lb"><span class="nm"></span><a class="tip" href="https://sensetrip.site" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg><span>Watch 50s demo</span><svg class="out" viewBox="0 0 24 24" aria-label="opens a new page"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div></div>
+        <div class="line"><p class="rd"><em></em><span></span></p></div>
+      </div>
+    </div></article>
+
+    <article class="slide cp dk" aria-label="Greater Bay Area Youth AI Innovation Camp"><div class="card">
+      <div class="front">
+        <div class="txt" data-f>
+          <p class="co">GBA Youth AI Innovation Camp<em class="chip">Organizer</em></p>
+          <h3 class="big">11 days, 200 sign-ups,<br>61 teams shipped</h3>
+          <p class="wh">All online. I also built the website and submission flow</p>
+          <button class="more" type="button"><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>How I ran it</button>
+        </div>
+        <div class="wk"><p>Student work</p><img data-i="w1" src="/site/img/w1.webp" width="720" height="300" decoding="async" loading="lazy" alt="Student project: MacauLens"><img data-i="w2" src="/site/img/w2.webp" width="720" height="300" decoding="async" loading="lazy" alt="Student project: Huanyou Miao"><img data-i="w3" src="/site/img/w3.webp" width="720" height="300" decoding="async" loading="lazy" alt="Student project: Triunity"></div>
+        <div class="night"></div>
+      </div>
+      <div class="scrim"></div>
+      <div class="sheet" role="dialog" aria-label="How I ran it"><button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+        <h3 class="big">How I ran it</h3>
+        <div class="cols">
+          <div><div class=v data-v=count></div><h4>11 days, 3 stages</h4><p>Meet AI, learn the methods, then build. <b>8 classes, 10 speakers, 5 judges.</b></p></div>
+          <div><div class=v data-v=team></div><h4>Open to beginners</h4><p>You could join alone and <b>we helped you find a team</b>. Hosted by <span lang="zh">Ao Sheng Zhi Jia</span>, Macao.</p></div>
+          <div><div class=v data-v=web></div><h4>Built the website myself</h4><p>Projects were submitted online. <b>10,000+ page views during the camp.</b></p></div>
+        </div></div>
+    </div></article>
+    <article class="slide mc" aria-label="Mira Care"><div class="card">
+      <div class="front">
+        <div class="txt" data-f>
+          <p class="co">Mira Care<em class="chip">Team lead</em></p>
+          <h3 class="big">AI glasses for<br>Hong Kong seniors</h3>
+          <p class="me2">Seniors gave feedback. 10 days later they tried a new version</p>
+          <div class="aw"><div><b class="big">Top 50</b>Tencent Light<br>AI for Good, China</div><div><b class="big">20+ seniors</b>tried it on<br>in Hong Kong</div></div>
+          <button class="more" type="button"><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>How we made it</button>
+        </div>
+        <div class="mp"><img data-i="mira" src="/site/img/mira.webp" width="1500" height="1002" decoding="async" loading="lazy" alt="Mira Care in Hong Kong: Zeming Chen talking with a senior who is trying the glasses"></div>
+        <div class="kt k0">
+          <svg class="room" viewBox="0 0 570 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Demo: as you leave home, the glasses warn that the stove is still on">
+            <defs><mask id="lens"><rect x="-700" y="-700" width="2000" height="2100" fill="#fff"/><rect x="36" y="222" width="236" height="206" rx="78" fill="#000"/><rect x="298" y="222" width="236" height="206" rx="78" fill="#000"/></mask></defs>
+            <path fill="#d3e3f1" d="M300 0h270v400H300z"/><path stroke="#e4eef7" stroke-width="5" fill="none" d="M300 100h270M300 200h270M300 300h270M390 0v400M480 0v400"/>
+            <path fill="#8fb4d6" d="M52 130h200v500H52z"/><path fill="#a9c8e4" d="M74 152h156v190H74zM74 366h156v242H74z"/><circle cx="224" cy="356" r="10" fill="#0b1a2b"/>
+            <path fill="#fff" d="M290 412h290v240H290z"/><path fill="#0b1a2b" d="M280 398h300v18H280z"/><path stroke="#cfdbe7" stroke-width="5" fill="none" d="M430 440v180M310 440h250"/>
+            <path stroke="#0b1a2b" stroke-width="8" fill="none" d="M358 394h116"/>
+            <g class="fl" fill="#e5562a"><path d="M370 392q-6-14 6-24 12 10 6 24zM394 392q-8-18 7-30 15 12 7 30zM421 392q-8-18 7-30 15 12 7 30zM450 392q-6-14 6-24 12 10 6 24z"/></g>
+            <path fill="#33475b" d="M352 296h128v52a14 14 0 0 1-14 14H366a14 14 0 0 1-14-14z"/><path stroke="#0b1a2b" stroke-width="9" fill="none" d="M344 296h144M338 318h14M480 318h14M416 284v8"/>
+            <g class="stm" stroke="#fff" stroke-width="7" fill="none"><path d="M388 268q-10-12 0-24t0-24M416 262q-10-12 0-24t0-24M444 268q-10-12 0-24t0-24"/></g>
+            <path stroke="#0b1a2b" stroke-width="5" d="M0 632h570"/>
+            <g class="gg"><path class="sh" mask="url(#lens)" fill="#0b1a2b" fill-opacity=".62" d="M-600-600h1800v1900H-600z"/>
+              <g fill="none" stroke="#0b1a2b" stroke-width="17"><rect x="36" y="222" width="236" height="206" rx="78"/><rect x="298" y="222" width="236" height="206" rx="78"/><path d="M272 300q13-16 26 0M38 282L-30 262M532 282l68-20"/></g>
+              <g class="say1"><rect x="62" y="290" width="184" height="66" rx="33" fill="#e5562a"/><text x="154" y="335" text-anchor="middle" font-size="34" font-weight="600" fill="#fff">Stove is on</text></g>
+              <g class="say2"><rect x="76" y="290" width="156" height="66" rx="33" fill="#fff"/><text x="154" y="335" text-anchor="middle" font-size="34" font-weight="600" fill="#0b1a2b">All off</text></g></g>
+          </svg>
+          <button class="tip" type="button"><svg viewBox="0 0 24 24"><path d="M5 2l14 11-6.4.9L9.6 20z"/></svg><span>Demo: put them on</span></button>
+        </div>
+      </div>
+      <div class="scrim"></div>
+      <div class="sheet" role="dialog" aria-label="How we made it"><button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+        <h3 class="big">How we made it</h3>
+        <div class="cols">
+          <div><div class=v data-v=ask></div><h4>Listened to 13 people</h4><p>Seniors, families, social workers, a carer, a geriatrician. <b>Seniors asked for safe, simple and dignified.</b></p></div>
+          <div><div class=v data-v=days></div><h4>A new version in 10 days</h4><p>Focus group on 13 August, community test on 23 August. <b>30+ came, we had one device, 20+ tried it.</b></p></div>
+          <div><div class=v data-v=fire></div><h4>Their words, our fixes</h4><p>Seniors pause longer, so the AI <b>waits for the right moment to answer</b>. They worry about the stove, so we built a reminder.</p></div>
+        </div></div>
+    </div></article>
+  </div><button class="ar prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><button class="ar next" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button></div>
+</section>
+
+<section class="off" id="off">
+  <div class="wrap"><h2 class="big">Outside work</h2></div>
+  <div class="ring" aria-label="Travel photos, drag to spin"><div class="r"></div></div>
+  <p class="wrap road"><b class="big">20+ countries so far</b></p>
+  <div class="wrap duo">
+    <div class="run" role="button" tabindex="0" aria-label="400 m hurdles in high school, National Level 2 athlete at the time. Click to jump"><h3 class="big">400 m hurdles<br>in high school</h3><span class="msg">Click to jump</span><p class="ath"><b>Competitive by nature</b>National Level 2 athlete back then. Now badminton, pool and long runs, where I think alone.</p><canvas></canvas></div>
+    <div class="bgo"><h3 class="big">Icebreaker bingo</h3><div class="sq"></div><div class="rs"><span>Tap what fits, get a line</span></div></div>
+  </div>
+  <div class="wrap duo b">
+    <div class="fuel" role="button" tabindex="0" aria-label="In my busiest month I used up 2 ChatGPT Plus, 1 Gemini, 1 Claude Max and 1 Claude Pro plans. Click to replay"><h3 class="big">Over ¥1,000 a month<br>on AI tools</h3><p>In my busiest month, I used up all five</p>
+      <ul><li><i></i><b>Maxed</b><span>ChatGPT<br>Plus</span></li><li><i></i><b>Maxed</b><span>ChatGPT<br>Plus</span></li><li><i></i><b>Maxed</b><span>Gemini</span></li><li><i></i><b>Maxed</b><span>Claude<br>Max</span></li><li><i></i><b>Maxed</b><span>Claude<br>Pro</span></li></ul>
+      <p>I explore the world with AI, and build with it.</p></div>
+    <div class="pod"><h3 class="big">Always learning</h3><p>Podcasts in, product ideas and notes out</p>
+      <div class="flowbox"><svg class="flow" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M31 21C40 21 38 50 46 50"/><path d="M31 79C40 79 38 50 46 50"/><path d="M54 50C62 50 60 21 69 21"/><path d="M54 50C62 50 60 79 69 79"/></svg><div class="dts"></div>
+        <div class="in"><button type="button">LateTalk<small>Podcast</small></button><button type="button">Silicon Valley 101<small>Podcast</small></button></div>
+        <div class="me0"><svg viewBox="0 0 200 220" aria-hidden="true"><path fill="#2f4fd0" d="M22 220c0-46 32-66 78-66s78 20 78 66z"/><path fill="#1d3390" d="M58 162c8 22 76 22 84 0l-12-12H70z"/><g class="hd"><path fill="#f2c7a0" d="M84 128h32v32a16 14 0 0 1-32 0z"/><ellipse cx="100" cy="92" rx="47" ry="52" fill="#f2c7a0"/><path fill="#0b1a2b" d="M50 92C42 30 80 18 104 20c34 2 52 28 46 72-6-12-8-22-12-30-22 6-46 4-62-4-10 8-18 18-26 34z"/><g fill="none" stroke="#0b1a2b" stroke-width="5"><circle cx="80" cy="96" r="16" fill="#fff"/><circle cx="121" cy="96" r="16" fill="#fff"/><path d="M96 95q5-4 9 0"/></g><circle cx="82" cy="97" r="4.500" fill="#0b1a2b"/><circle cx="119" cy="97" r="4.500" fill="#0b1a2b"/><path d="M88 124q12 9 24 0" fill="none" stroke="#0b1a2b" stroke-width="5" stroke-linecap="round"/><path d="M44 92C38-4 162-4 156 92" fill="none" stroke="#e5562a" stroke-width="11" stroke-linecap="round"/><rect x="32" y="78" width="24" height="42" rx="12" fill="#e5562a"/><rect x="144" y="78" width="24" height="42" rx="12" fill="#e5562a"/></g></svg></div><div class="outs"><span>Product ideas</span><span>RedNote posts</span></div></div></div>
+  </div>
+</section>
+
+<section class="end" id="contact">
+  <h2 class="big">Ready in Feb 2027</h2>
+  <img class="mt" data-i="secedacut" src="/site/img/secedacut.webp" width="1333" height="2000" decoding="async" loading="lazy" alt="Zeming Chen in the snowy Dolomites">
+  <div class="txt"><p>AI product internship<br>Mainland China / Hong Kong / Singapore<br><span class="nb">Mandarin, Cantonese,</span> <span class="nb">English (IELTS 7.0)</span></p>
+  <div class="bs"><button class="btn k mail" type="button">Copy email</button><a class="btn l" href="/resume-zeming-chen.pdf#page=2" target="resume" rel="noopener">Résumé PDF</a></div>
+  <p class="ad">chen-zm25@mails.tsinghua.edu.cn</p></div>
+</section>
+
+<section class="stu" id="study">
+  <div class="wrap"><h2 class="big">Coursework</h2><div class="rep">
+    <a href="/docs/airasia-global-strategy.pdf" target="_blank" rel="noopener"><span class="im"><img data-i="cv1" src="/site/img/cv1.webp" width="760" height="427" decoding="async" loading="lazy" alt="AirAsia global strategy, cover"></span><b>AirAsia: strategy under an oil price shock</b><span>St. Gallen, Global Strategy, 2026</span></a>
+    <a href="/docs/henkel-why-carry-it.pdf" target="_blank" rel="noopener"><span class="im"><img data-i="cv2" src="/site/img/cv2.webp" width="760" height="427" decoding="async" loading="lazy" alt="Henkel case, cover"></span><b>Henkel: order at the shelf, delivered home</b><span>St. Gallen, Digital Transformation, 2026</span></a>
+    <a href="/docs/rednote-petday.pdf" target="_blank" rel="noopener"><span class="im"><img data-i="cv3" src="/site/img/cv3.webp" width="760" height="427" decoding="async" loading="lazy" alt="RedNote Pet Day study, cover"></span><b>RedNote: Pet Day and wellbeing</b><span>Tsinghua, Organizational Behavior, 2025</span></a>
+    <a href="/docs/lululemon-strategy.pdf" target="_blank" rel="noopener"><span class="im"><img data-i="cv4" src="/site/img/cv4.webp" width="760" height="427" decoding="async" loading="lazy" alt="Lululemon strategy, cover"></span><b>Lululemon: strategy review</b><span>Tsinghua, Strategic Management, 2025</span></a>
+  </div></div>
+  <div class="wrap aws"><h2 class="big">Awards</h2><div class="cn"><button type="button" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><button type="button" aria-label="Forward"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button></div></div>
+  <div class="certs">
+    <button type="button"><img data-i="ce1" src="/site/img/ce1.webp" width="461" height="820" decoding="async" loading="lazy" alt="Future Traveler Global Challenge, 2nd Prize"><b>Future Traveler Global Challenge, 2nd Prize</b><span>Tsinghua x-lab × DidaTravel, 2026</span></button>
+    <button type="button"><img data-i="ce2" src="/site/img/ce2.webp" width="579" height="820" decoding="async" loading="lazy" alt="Highest International Potential"><b>Highest International Potential</b><span>SDG Open Hack, Tsinghua, 2026</span></button>
+    <button type="button"><img data-i="ce3" src="/site/img/ce3.webp" width="615" height="820" decoding="async" loading="lazy" alt="Highest International Potential, trophy"><b>Highest International Potential, trophy</b><span>8th SDG Open Hack, Tsinghua</span></button>
+    <button type="button"><img data-i="ce4" src="/site/img/ce4.webp" width="582" height="820" decoding="async" loading="lazy" alt="National Advertising Art Competition, 3rd Prize"><b>National Advertising Art Competition, 3rd Prize</b><span>Campaign planning, 2023</span></button>
+    <button type="button"><img data-i="ce5" src="/site/img/ce5.webp" width="579" height="820" decoding="async" loading="lazy" alt="Scholarship for HK, Macao and Overseas Students, 1st Prize"><b>Scholarship for HK, Macao and Overseas Students, 1st Prize</b><span>Fudan University, two years running, 2021 – 2023</span></button>
+    <button type="button"><img data-i="ce6" src="/site/img/ce6.webp" width="820" height="574" decoding="async" loading="lazy" alt="Outstanding Student, Fudan"><b>Outstanding Student, Fudan</b><span>2021 – 2022</span></button>
+    <button type="button"><img data-i="ce7" src="/site/img/ce7.webp" width="820" height="581" decoding="async" loading="lazy" alt="Fudan Athletics Meet, 110 m hurdles, 3rd"><b>Fudan Athletics Meet, 110 m hurdles, 3rd</b><span>61st Athletics Meet</span></button>
+    <button type="button"><img data-i="ce8" src="/site/img/ce8.webp" width="820" height="594" decoding="async" loading="lazy" alt="Outstanding Student Officer"><b>Outstanding Student Officer</b><span>Fudan School of Journalism, spring 2022</span></button>
+    <button type="button"><img data-i="ce9" src="/site/img/ce9.webp" width="579" height="820" decoding="async" loading="lazy" alt="Tencent Future PM Camp"><b>Tencent Future PM Camp</b><span>Certificate, Feb 2026</span></button>
+    <button type="button"><img data-i="ce10" src="/site/img/ce10.webp" width="579" height="820" decoding="async" loading="lazy" alt="Tencent Ads Algorithm Camp"><b>Tencent Ads Algorithm Camp</b><span>Certificate, Nov 2025</span></button>
+  </div>
+</section>
+</main>
+<div class="lb0" role="dialog" aria-label="Certificate, full size"><img alt=""><p></p><button type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+<a class="cvp" href="/resume-zeming-chen.pdf#page=2" target="resume" rel="noopener">Résumé</a>
+<div class="toast" role="status"></div>
+0:{"P":null,"b":"VRfFEIWn7CyhUs4dL3QDL","c":["",""],"q":"","i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/fe98e194a65d706a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/25b168942b1c6fa5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"wrap","style":{"minHeight":"100svh","display":"grid","alignContent":"center","justifyItems":"start","gap":28},"children":[["$","h1",null,{"className":"big","style":{"fontSize":"clamp(30px,5vw,60px)"},"children":"这一页已经不在了"}],["$","$L4",null,{"href":"/","className":"btn o","children":"回到主页 Home"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L5",null,{}]]}]}]]}],{"children":[["$","$1","c",{"children":[[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(localStorage.getItem('portfolio-locale')==='zh')location.replace('/zh/'+location.hash)}catch(e){}"}}],[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.documentElement.lang=\"en\""}}],["$","div",null,{"className":"site en","lang":"en","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$6"}}],"$L7"]],["$L8"],"$L9"]}],{},null,false,false]},null,false,false],"$La",false]],"m":"$undefined","G":["$b",[]],"S":true}
+c:I[23,["/_next/static/chunks/25b168942b1c6fa5.js","/_next/static/chunks/4cd9703ac2dca321.js"],"Boot"]
+d:I[11282,["/_next/static/chunks/d5e289bff96cf0c1.js","/_next/static/chunks/0eed89cda4daeeed.js"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:I[11282,["/_next/static/chunks/d5e289bff96cf0c1.js","/_next/static/chunks/0eed89cda4daeeed.js"],"ViewportBoundary"]
+12:I[11282,["/_next/static/chunks/d5e289bff96cf0c1.js","/_next/static/chunks/0eed89cda4daeeed.js"],"MetadataBoundary"]
+7:["$","$Lc",null,{"src":"/site/app.en.js?v=cd0f596d"}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/4cd9703ac2dca321.js","async":true,"nonce":"$undefined"}]
+9:["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]
+a:["$","$1","h",{"children":[null,["$","$L10",null,{"children":"$L11"}],["$","div",null,{"hidden":true,"children":["$","$L12",null,{"children":["$","$e",null,{"name":"Next.Metadata","children":"$L13"}]}]}],null]}]
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#6fa9e0"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]
+14:I[37434,["/_next/static/chunks/d5e289bff96cf0c1.js","/_next/static/chunks/0eed89cda4daeeed.js"],"IconMark"]
+f:null
+13:[["$","title","0",{"children":"Zeming Chen 陈泽铭 | AI Product Manager"}],["$","meta","1",{"name":"description","content":"Tsinghua MiM, Fudan BA in Advertising. Internships at Tencent Video, Shopee and VF; led a team turning 10+ trips across Europe into SenseTrip, a commercial-grade travel agent (Future Traveler Global Challenge, 2nd prize)."}],["$","meta","2",{"name":"author","content":"陈泽铭 Zeming Chen"}],["$","meta","3",{"name":"keywords","content":"陈泽铭,Zeming Chen,AI 产品经理,SenseTrip,旅行 Agent,清华大学,复旦大学"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","link","5",{"rel":"canonical","href":"https://johnchen-labs.github.io/"}],["$","link","6",{"rel":"alternate","hrefLang":"zh-CN","href":"https://johnchen-labs.github.io/zh/"}],["$","link","7",{"rel":"alternate","hrefLang":"en","href":"https://johnchen-labs.github.io/"}],["$","meta","8",{"property":"og:title","content":"Zeming Chen 陈泽铭 | AI Product Manager"}],["$","meta","9",{"property":"og:description","content":"Tsinghua MiM, Fudan BA in Advertising. Internships at Tencent Video, Shopee and VF; led a team turning 10+ trips across Europe into SenseTrip, a commercial-grade travel agent (Future Traveler Global Challenge, 2nd prize)."}],["$","meta","10",{"property":"og:url","content":"https://johnchen-labs.github.io/"}],["$","meta","11",{"property":"og:site_name","content":"Zeming Chen 陈泽铭"}],["$","meta","12",{"property":"og:locale","content":"en_US"}],["$","meta","13",{"property":"og:image","content":"https://johnchen-labs.github.io/share.jpg"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Zeming Chen 陈泽铭 | AI Product Manager"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"Zeming Chen 陈泽铭 | AI Product Manager"}],["$","meta","20",{"name":"twitter:description","content":"Tsinghua MiM, Fudan BA in Advertising. Internships at Tencent Video, Shopee and VF; led a team turning 10+ trips across Europe into SenseTrip, a commercial-grade travel agent (Future Traveler Global Challenge, 2nd prize)."}],["$","meta","21",{"name":"twitter:image","content":"https://johnchen-labs.github.io/share.jpg"}],["$","link","22",{"rel":"icon","href":"/favicon.ico?favicon.bba7f4d3.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","23",{"rel":"icon","href":"/icon.png?icon.2bfdea31.png","sizes":"192x192","type":"image/png"}],["$","link","24",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.6ac80b11.png","sizes":"180x180","type":"image/png"}],["$","$L14","25",{}]]

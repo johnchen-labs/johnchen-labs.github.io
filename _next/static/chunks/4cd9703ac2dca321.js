@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,23,e=>{"use strict";var t=e.i(43447);function c({src:e}){return(0,t.useEffect)(()=>{if(document.getElementById("site-app"))return;let t=document.createElement("script");t.id="site-app",t.src=e,document.body.append(t)},[e]),null}e.s(["Boot",()=>c])}]);
